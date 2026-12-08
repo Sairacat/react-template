@@ -1,7 +1,20 @@
+import { useState } from "react"
+
 function App() {
-    return(
-        <h1>HEADLINE</h1>
-    )
+    const [heading, setHeading] = useState("Magnificent Monkeys");
+
+    const clickHandler = () => {
+        setHeading("Radical Rhinos");
+    };
+
+    return (
+        <>
+        <button type="button" onClick={clickHandler}>
+            Click Me
+        </button>
+        <h1>{heading}</h1>
+        </>
+    );
 }
 
 export default App
